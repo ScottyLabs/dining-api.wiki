@@ -32,7 +32,7 @@
 * **Multiple Time Strings with Same Closing Times and One Time String with Later Opening Time - NOT Accounted For**
     * Actual Time String Variant(s)
         * Wednesday • 8:00 AM - 4:00 PM, 9:00 AM - 4:00 PM
-        * Wednesday • 9:00 AM - 4:00 PM, 8:00 AM - 2:00 PM
+        * Wednesday • 9:00 AM - 4:00 PM, 8:00 AM - 4:00 PM
     * Desired Logic 
         * Push Only The Instance of the Time String with the Earlier Opening Time Into Times Array
 * **Overlapping Time Strings - NOT Accounted For**
